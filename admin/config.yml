@@ -244,7 +244,7 @@ collections:
             widget: list
             summary: "{{fields.label}} — {{fields.title}}"
             fields:
-              - { name: type, label: Jenis, widget: select, options: [Video, PDF, Research, Link, Text] }
+              - { name: type, label: Jenis, widget: select, options: [Video, PDF, Research, Link, Text, UTS, UAS] }
               - { name: section, label: "Judul pembatas di atas assignment ini (opsional, mis. Midterm Exam)", widget: string, required: false }
               - { name: label, label: "Label (mis. Assignment 3)", widget: string }
               - { name: title, label: Judul, widget: string }
