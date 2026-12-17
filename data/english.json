@@ -1,7 +1,7 @@
 {
   "kicker": "Coursework · Class D · Universitas Ahmad Dahlan",
   "title": "Professional\nEnglish Class",
-  "intro": "Assignments, midterm and final exam work from my Professional English course, practising how to introduce myself and communicate clearly and politely in English for real, everyday professional situations.",
+  "intro": "Assignments and midterm exam answers from my Professional English course, practising how to introduce myself and communicate clearly and politely in English for real, everyday professional situations.",
   "items": [
     {
       "type": "Video",
@@ -123,6 +123,73 @@
       }
     },
     {
+      "type": "Research",
+      "label": "Assignment 5 · Journals",
+      "title": "Journal Articles on Cybersecurity Awareness",
+      "description": "A group assignment on the topic “Cybersecurity in Everyday Life”. Each member of Group 2 read one journal article and used its findings in our presentation and podcast. My article is Okeke (2026), on how cybersecurity awareness relates to phishing vulnerability.",
+      "points": [],
+      "links": [],
+      "journals_label": "Group 2 · Cybersecurity awareness",
+      "journals": [
+        {
+          "title": "The Impact of Cybersecurity Awareness on Phishing Attack Vulnerability",
+          "source": "Okeke (2026) · Journal of Cyber Security 8, 281–317 · read by me",
+          "url": "https://doi.org/10.32604/jcs.2026.079750",
+          "pdf": "",
+          "doi": "10.32604/jcs.2026.079750"
+        },
+        {
+          "title": "Urgensi Kesadaran Menjaga Data Pribadi secara Digital bagi Mahasiswa",
+          "source": "Pramulia, Reynold, Chung & Perdana (2024) · Jurnal Serina Sains, Teknik dan Kedokteran 2(1), 177–182 · read by Laelatun Nur Hasanah",
+          "url": "https://doi.org/10.24912/jsstk.v2i1.33548",
+          "pdf": "",
+          "doi": "10.24912/jsstk.v2i1.33548"
+        },
+        {
+          "title": "Analisis Kesadaran Keamanan terhadap Ancaman Phishing",
+          "source": "Vadila & Pratama (2021) · AUTOMATA 2(2) · read by Regita Cahya Kamila",
+          "url": "https://journal.uii.ac.id/AUTOMATA/article/view/19512",
+          "pdf": "https://journal.uii.ac.id/AUTOMATA/article/download/19512/11552",
+          "doi": ""
+        }
+      ]
+    },
+    {
+      "type": "PDF",
+      "label": "Assignment 5 · Slides",
+      "title": "Presentation Slides: Cybersecurity in Everyday Life",
+      "description": "The 11-slide deck that Group 2 made to go with our podcast, from what cybersecurity means to the habits that keep us safe online.",
+      "points": [
+        "What cybersecurity is and why it matters",
+        "Common threats and how phishing works",
+        "Findings from Indonesian studies",
+        "The role of programmers and six safety habits"
+      ],
+      "pdf": "/asset/docs/english-assignment-5-slides.pdf",
+      "links": [],
+      "preview": {
+        "src": "/asset/img/podcast-slides-preview.jpg",
+        "alt": "Title slide and research findings slide from the Group 2 cybersecurity presentation",
+        "label": "Slides · 11 pages"
+      }
+    },
+    {
+      "type": "Video",
+      "label": "Assignment 5 · Video",
+      "title": "Video Podcast: Are We Really Safe Online?",
+      "description": "Our group video podcast in English, which I hosted with Laelatun Nur Hasanah and Regita Cahya Kamila. We talked through common cyber threats, how phishing works, what the research says, and simple habits to stay safe.",
+      "points": [],
+      "video_url": "https://drive.google.com/file/d/1_2i9dWwLNYJasVAVVjeK_Cexqt1JSAxn/view",
+      "video_cover_title": "Podcast",
+      "video_cover_subtitle": "Group 2 · Hosted by Septia Nenengsih",
+      "links": [
+        {
+          "label": "Podcast script (PDF)",
+          "url": "/asset/docs/english-assignment-5-podcast-script.pdf"
+        }
+      ]
+    },
+    {
       "section": "Midterm Exam · Gasal 2026/2027",
       "type": "UTS",
       "label": "Midterm · Part A",
@@ -161,32 +228,6 @@
       "video_cover_title": "Midterm",
       "video_cover_subtitle": "Video presentation · Septia Nenengsih",
       "links": []
-    },
-    {
-      "section": "Final Exam · Gasal 2026/2027",
-      "type": "UAS",
-      "label": "Final · Group Project",
-      "title": "Video Podcast: Cybersecurity in Everyday Life",
-      "description": "Our final exam project: a group video podcast, “Are We Really Safe Online?”, which I hosted with Laelatun Nur Hasanah and Regita Cahya Kamila. Each of us brought findings from a journal article we read on cybersecurity awareness and phishing.",
-      "points": [
-        "My journal: Okeke (2026) on cybersecurity awareness and phishing vulnerability",
-        "Common threats: phishing, malware, data leaks and weak passwords",
-        "How phishing works, with a real fake PayPal email",
-        "What programmers can do, plus six everyday safety habits"
-      ],
-      "video_url": "https://drive.google.com/file/d/1_2i9dWwLNYJasVAVVjeK_Cexqt1JSAxn/view",
-      "video_cover_title": "Podcast",
-      "video_cover_subtitle": "Group 2 · Hosted by Septia Nenengsih",
-      "links": [
-        {
-          "label": "Podcast script (PDF)",
-          "url": "/asset/docs/english-final-podcast-script.pdf"
-        },
-        {
-          "label": "Slides (PDF)",
-          "url": "/asset/docs/english-final-podcast-slides.pdf"
-        }
-      ]
     }
   ]
 }
