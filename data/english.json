@@ -1,7 +1,7 @@
 {
   "kicker": "Coursework · Class D · Universitas Ahmad Dahlan",
   "title": "Professional\nEnglish Class",
-  "intro": "Assignments and midterm exam answers from my Professional English course, practising how to introduce myself and communicate clearly and politely in English for real, everyday professional situations.",
+  "intro": "Assignments, midterm and final exam work from my Professional English course, practising how to introduce myself and communicate clearly and politely in English for real, everyday professional situations.",
   "items": [
     {
       "type": "Video",
@@ -161,6 +161,32 @@
       "video_cover_title": "Midterm",
       "video_cover_subtitle": "Video presentation · Septia Nenengsih",
       "links": []
+    },
+    {
+      "section": "Final Exam · Gasal 2026/2027",
+      "type": "UAS",
+      "label": "Final · Group Project",
+      "title": "Video Podcast: Cybersecurity in Everyday Life",
+      "description": "Our final exam project: a group video podcast, “Are We Really Safe Online?”, which I hosted with Laelatun Nur Hasanah and Regita Cahya Kamila. Each of us brought findings from a journal article we read on cybersecurity awareness and phishing.",
+      "points": [
+        "My journal: Okeke (2026) on cybersecurity awareness and phishing vulnerability",
+        "Common threats: phishing, malware, data leaks and weak passwords",
+        "How phishing works, with a real fake PayPal email",
+        "What programmers can do, plus six everyday safety habits"
+      ],
+      "video_url": "https://drive.google.com/file/d/1_2i9dWwLNYJasVAVVjeK_Cexqt1JSAxn/view",
+      "video_cover_title": "Podcast",
+      "video_cover_subtitle": "Group 2 · Hosted by Septia Nenengsih",
+      "links": [
+        {
+          "label": "Podcast script (PDF)",
+          "url": "/asset/docs/english-final-podcast-script.pdf"
+        },
+        {
+          "label": "Slides (PDF)",
+          "url": "/asset/docs/english-final-podcast-slides.pdf"
+        }
+      ]
     }
   ]
 }
