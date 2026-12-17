@@ -123,6 +123,47 @@
       }
     },
     {
+      "section": "Midterm Exam · Gasal 2026/2027",
+      "type": "UTS",
+      "label": "Midterm · Part A",
+      "title": "Job Application Letter",
+      "description": "My midterm answer for Part A: a formal application letter for the Junior CRM and Data Analyst position at TechNova Digital Solutions, built on my fundraising internship at Lazismu DIY.",
+      "points": [
+        "Technical skills: Python, PHP, Laravel, Excel",
+        "CRM data management and donation records",
+        "Excel data cleaning of thousands of donation entries",
+        "Event experience as photographer, poster editor and MC"
+      ],
+      "links": [
+        {
+          "label": "Open in Google Drive",
+          "url": "https://drive.google.com/file/d/11LZmSNl5Du7td6-yzNVQaOrwKA4NOB_I/view"
+        }
+      ],
+      "excerpt": {
+        "label": "Excerpt · My letter",
+        "subject": "Subject: Application for the Position of Junior CRM and Data Analyst",
+        "greeting": "",
+        "body": [
+          "I am writing to apply for the position of Junior CRM and Data Analyst at TechNova Digital Solutions. I am a seventh-semester Informatics student at Universitas Ahmad Dahlan, Yogyakarta, with a strong interest in business data and information systems.",
+          "Most importantly, I am eager to keep learning and growing professionally."
+        ],
+        "signoff": ""
+      }
+    },
+    {
+      "type": "UTS",
+      "label": "Midterm · Part B",
+      "title": "Three-Minute Video Presentation",
+      "description": "My midterm answer for Part B: a three-minute video in English that accompanies my application letter for the TechNova Digital Solutions position.",
+      "points": [],
+      "video_url": "https://drive.google.com/file/d/1tqNRRvfNp65uSL2gaGN1hh3PkexYJOQw/view",
+      "video_cover_title": "Midterm",
+      "video_cover_subtitle": "Video presentation · Septia Nenengsih",
+      "links": []
+    },
+    {
+      "section": "Assignments · After Midterm",
       "type": "Research",
       "label": "Assignment 5 · Journals",
       "title": "Journal Articles on Cybersecurity Awareness",
@@ -188,46 +229,6 @@
           "url": "/asset/docs/english-assignment-5-podcast-script.pdf"
         }
       ]
-    },
-    {
-      "section": "Midterm Exam · Gasal 2026/2027",
-      "type": "UTS",
-      "label": "Midterm · Part A",
-      "title": "Job Application Letter",
-      "description": "My midterm answer for Part A: a formal application letter for the Junior CRM and Data Analyst position at TechNova Digital Solutions, built on my fundraising internship at Lazismu DIY.",
-      "points": [
-        "Technical skills: Python, PHP, Laravel, Excel",
-        "CRM data management and donation records",
-        "Excel data cleaning of thousands of donation entries",
-        "Event experience as photographer, poster editor and MC"
-      ],
-      "links": [
-        {
-          "label": "Open in Google Drive",
-          "url": "https://drive.google.com/file/d/11LZmSNl5Du7td6-yzNVQaOrwKA4NOB_I/view"
-        }
-      ],
-      "excerpt": {
-        "label": "Excerpt · My letter",
-        "subject": "Subject: Application for the Position of Junior CRM and Data Analyst",
-        "greeting": "",
-        "body": [
-          "I am writing to apply for the position of Junior CRM and Data Analyst at TechNova Digital Solutions. I am a seventh-semester Informatics student at Universitas Ahmad Dahlan, Yogyakarta, with a strong interest in business data and information systems.",
-          "Most importantly, I am eager to keep learning and growing professionally."
-        ],
-        "signoff": ""
-      }
-    },
-    {
-      "type": "UTS",
-      "label": "Midterm · Part B",
-      "title": "Three-Minute Video Presentation",
-      "description": "My midterm answer for Part B: a three-minute video in English that accompanies my application letter for the TechNova Digital Solutions position.",
-      "points": [],
-      "video_url": "https://drive.google.com/file/d/1tqNRRvfNp65uSL2gaGN1hh3PkexYJOQw/view",
-      "video_cover_title": "Midterm",
-      "video_cover_subtitle": "Video presentation · Septia Nenengsih",
-      "links": []
     }
   ]
 }
