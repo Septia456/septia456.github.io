@@ -216,6 +216,17 @@
     },
     {
       "type": "Video",
+      "label": "Assignment 5 · Discussion",
+      "title": "Group Discussion: Preparing Our Final Presentation",
+      "description": "A recorded Google Meet discussion where Group 2 (Laelatun Nur Hasanah, Regita Cahya Kamila and I) went over the final report of our presentation, “Cybersecurity in Everyday Life: Are We Really Safe Online?”, as a draft before recording the podcast.",
+      "points": [],
+      "video_url": "https://drive.google.com/file/d/12TGQS4rn2SlRY11L5k3zjtF9jl5nrrIl/view",
+      "video_cover_title": "Discussion",
+      "video_cover_subtitle": "Group 2 · Google Meet",
+      "links": []
+    },
+    {
+      "type": "Video",
       "label": "Assignment 5 · Video",
       "title": "Video Podcast: Are We Really Safe Online?",
       "description": "Our group video podcast in English, which I hosted with Laelatun Nur Hasanah and Regita Cahya Kamila. We talked through common cyber threats, how phishing works, what the research says, and simple habits to stay safe.",
